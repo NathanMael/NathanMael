@@ -30,6 +30,7 @@
 - [ ] 🧠 Progresser en algorithmique
 - [ ] 🚀 Terminer un projet dans chaque langage
 - [ ] 🎨 Construire mon portfolio
+- [ ] 🕹️ Creer mon propre jeu et le publier 
 
 ---
 
