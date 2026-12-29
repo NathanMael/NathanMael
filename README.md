@@ -48,12 +48,12 @@
 
 <div align="center">
 
-![Discord](https://img.shields.io/badge/Discord-TON__PSEUDO-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/TON_INSTA)
+![Discord](https://img.shields.io/badge/Discord-ltznath-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/itz._.n4than)
 
-[![Mail pro](https://img.shields.io/badge/Mail-Pro-4B6CB7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:MAIL_PRO)
-[![Mail perso](https://img.shields.io/badge/Mail-Perso-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:MAIL_PERSO)
-[![Mail école](https://img.shields.io/badge/Mail-%C3%89cole-2EA44F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:MAIL_ECOLE)
+[![Mail pro](https://img.shields.io/badge/Mail-Pro-4B6CB7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathanmael004@gmail.com)
+[![Mail perso](https://img.shields.io/badge/Mail-Perso-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathanmael444@gmail.com)
+[![Mail école](https://img.shields.io/badge/Mail-%C3%89cole-2EA44F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathan.NASOLO@ortmontreuil.fr)
 
 </div>
 
